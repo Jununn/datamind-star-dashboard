@@ -1,6 +1,6 @@
 window.DATAMIND_STAR_SNAPSHOT = {
   "repo": "OpenDCAI/DataMind",
-  "fetched_at": "2026-12-04T21:43:09.801Z",
+  "fetched_at": "2026-12-05T21:37:17.201Z",
   "source": "GitHub REST API stargazers/history daily counts",
   "source_url": "https://api.github.com/repos/OpenDCAI/DataMind/stargazers/history",
   "stars": 457,
@@ -1013,6 +1013,10 @@ window.DATAMIND_STAR_SNAPSHOT = {
     },
     {
       "date": "2026-12-04",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
       "count": 0
     }
   ]
