@@ -1,12 +1,12 @@
 window.DATAMIND_STAR_SNAPSHOT = {
   "repo": "OpenDCAI/DataMind",
-  "fetched_at": "2026-12-10T04:45:22.135Z",
+  "fetched_at": "2026-12-11T06:51:00.888Z",
   "source": "GitHub REST API stargazers/history daily counts",
   "source_url": "https://api.github.com/repos/OpenDCAI/DataMind/stargazers/history",
   "stars": 457,
   "history_total": 453,
   "history_difference": 4,
-  "forks": 60,
+  "forks": 61,
   "open_issues": 1,
   "scope": "历史日增保留已记录值；新日期追加，上次抓取当日仅补增；日增累计可能与当前 Star 总数不同",
   "timezone": "UTC",
@@ -1037,6 +1037,10 @@ window.DATAMIND_STAR_SNAPSHOT = {
     },
     {
       "date": "2026-12-10",
+      "count": 0
+    },
+    {
+      "date": "2026-12-11",
       "count": 0
     }
   ]
