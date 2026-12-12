@@ -1,6 +1,6 @@
 {
   "repo": "OpenDCAI/DataMind",
-  "fetched_at": "2026-12-11T06:51:00.888Z",
+  "fetched_at": "2026-12-12T06:49:27.319Z",
   "source": "GitHub REST API stargazers/history daily counts",
   "source_url": "https://api.github.com/repos/OpenDCAI/DataMind/stargazers/history",
   "stars": 457,
@@ -1041,6 +1041,10 @@
     },
     {
       "date": "2026-12-11",
+      "count": 0
+    },
+    {
+      "date": "2026-12-12",
       "count": 0
     }
   ]
